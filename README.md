@@ -49,7 +49,7 @@ We support 11 markets (AU, NZ, TW, HK, JP, SG, TH, MY, VN, ID, PH) and 10 native
 
 ---
 
-## What's in the box (13 features)
+## What's in the box (15 features)
 
 1. **First-party signal capture** — fbp / fbc / ttclid / line_uuid / gclid via your own subdomain, ad-blocker and ITP-tolerant
 2. **Identity bridge** — anonymous_id ↔ member_id mapping with 30-day cookie repair on conversion
@@ -64,6 +64,8 @@ We support 11 markets (AU, NZ, TW, HK, JP, SG, TH, MY, VN, ID, PH) and 10 native
 11. **Audience automation** — BigQuery audience condition scans → automatic CAPI re-emission
 12. **Retention you control** — 730-day default with automated BigQuery + Firestore deletion policy you can tune
 13. **Observability built-in** — Cloud Monitoring + Slack/Email alerts + per-event audit trail in BigQuery
+14. **Consent governance · 11 jurisdictions** — Cookie banner v2 with server-verified consent state, 1-month re-prompt cycle, lawful basis routed to APPI / PIPL / PDPA / GDPR Art.6(1)(f) per market
+15. **Forensic-ready audit trail** — every login, mutation, and event tagged with actor / IP / UA / Cloudflare ray_id; super-admin-only IP intelligence dashboard; 365-day forensic retention for incident response
 
 → Detail per feature: **<https://www.topadsroi.com/features/>**
 
@@ -105,7 +107,7 @@ Browser/H5 ──Event Trigger──▶ Server GTM (Cloud Run) ──API Dispatc
                             Admin Panel (configure routes, audiences, retention)
 ```
 
-Five defence-in-depth layers, 13 acceptance stages — full architecture at **<https://www.topadsroi.com/docs/>**.
+Five defence-in-depth layers, 15 acceptance stages — full architecture at **<https://www.topadsroi.com/docs/>**.
 
 ---
 
@@ -113,7 +115,7 @@ Five defence-in-depth layers, 13 acceptance stages — full architecture at **<h
 
 ### What is server-side Google Tag Manager?
 
-Server-side GTM (sGTM) is a Google-provided container that runs in your own cloud (typically Cloud Run on GCP) and acts as a relay between your website and ad platforms. Instead of the browser sending events directly to Meta, TikTok, etc., the browser sends to your sGTM container, which then sends server-to-server to each ad platform via their Conversions API. This restores tracking signal lost to iOS ATT, Safari ITP, and ad-blockers. See https://www.topadsroi.com/features/ for the 13 features TopAdsROI ships on top of base sGTM.
+Server-side GTM (sGTM) is a Google-provided container that runs in your own cloud (typically Cloud Run on GCP) and acts as a relay between your website and ad platforms. Instead of the browser sending events directly to Meta, TikTok, etc., the browser sends to your sGTM container, which then sends server-to-server to each ad platform via their Conversions API. This restores tracking signal lost to iOS ATT, Safari ITP, and ad-blockers. See https://www.topadsroi.com/features/ for the 15 features TopAdsROI ships on top of base sGTM.
 
 ### Why do I need server-side GTM if I already have a Facebook Pixel?
 

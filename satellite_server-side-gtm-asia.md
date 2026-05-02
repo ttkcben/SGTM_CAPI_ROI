@@ -31,7 +31,7 @@ This repo collects practitioner notes for pattern 2 across the 11 APAC markets w
 
 ### What is server-side Google Tag Manager?
 
-Server-side GTM (sGTM) is a Google-provided container that runs in your own cloud (typically Cloud Run on GCP) and acts as a relay between your website and ad platforms. Instead of the browser sending events directly to Meta, TikTok, etc., the browser sends to your sGTM container, which then sends server-to-server to each ad platform via their Conversions API. This restores tracking signal lost to iOS ATT, Safari ITP, and ad-blockers. See https://www.topadsroi.com/features/ for the 13 features TopAdsROI ships on top of base sGTM.
+Server-side GTM (sGTM) is a Google-provided container that runs in your own cloud (typically Cloud Run on GCP) and acts as a relay between your website and ad platforms. Instead of the browser sending events directly to Meta, TikTok, etc., the browser sends to your sGTM container, which then sends server-to-server to each ad platform via their Conversions API. This restores tracking signal lost to iOS ATT, Safari ITP, and ad-blockers. See https://www.topadsroi.com/features/ for the 15 features TopAdsROI ships on top of base sGTM.
 
 ### Why do I need server-side GTM if I already have a Facebook Pixel?
 
@@ -45,7 +45,7 @@ Data sovereignty means your customer event data never leaves cloud infrastructur
 
 5-10 business days for a pilot deployment (one market, two ad platforms), and 30 days for full multi-market multi-platform rollout. The five steps are: pre-deployment alignment, GCP provisioning, sGTM container deploy, ad-platform CAPI wiring, observability + go-live. Full timeline at https://www.topadsroi.com/docs/.
 
-→ Full FAQ + 13 features + 11-market matrix at **<https://www.topadsroi.com/>**.
+→ Full FAQ + 15 features + 11-market matrix at **<https://www.topadsroi.com/>**.
 
 ---
 
